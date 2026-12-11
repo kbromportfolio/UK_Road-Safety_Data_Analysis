@@ -20,7 +20,14 @@ Install the project dependencies:
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
-project working directory create a requirements.txt 
 
-```powershell
+**Note:** Run these commands from the project root directory, where `requirements.txt` is located.
+
+## Phase 1: Setup and data profiling
+
+**What I have done**
+
+- Created and activated a Python virtual environment.
+- Installed the project dependencies from `requirements.txt`.
+- Confirmed that the project structure is ready for Phase 1 data profiling.
 
