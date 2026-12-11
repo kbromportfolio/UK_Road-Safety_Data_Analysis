@@ -1,0 +1,5 @@
+light_name,collisions,casualties,vehicles,fatal_or_serious_collisions,fatal_or_serious_share
+Daylight,72814,91168,133669,18444,0.2533029362485236
+Darkness - lights lit,20705,25566,37129,5554,0.2682443854141512
+Darkness - no lighting,5682,8364,9164,2062,0.36290038718761
+Darkness - lights unlit,720,923,1242,208,0.28888888888888886

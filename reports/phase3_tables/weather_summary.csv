@@ -1,0 +1,9 @@
+weather_name,collisions,casualties,vehicles,fatal_or_serious_collisions,fatal_or_serious_share
+"Fine, no high winds",83405,105172,152256,22336,0.26780169054613034
+"Raining, no high winds",10230,13328,18158,2666,0.2606060606060606
+Other,3314,3966,5794,689,0.207905853952927
+"Raining, high winds",880,1159,1445,247,0.2806818181818182
+"Fine, high winds",715,907,1259,230,0.32167832167832167
+Fog or mist,342,466,565,110,0.3216374269005848
+"Snowing, no high winds",235,315,425,67,0.2851063829787234
+"Snowing, high winds",19,23,36,2,0.10526315789473684

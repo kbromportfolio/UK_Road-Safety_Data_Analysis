@@ -25,16 +25,18 @@ python -m pip install -r requirements.txt
 
 ## Phase 1: Setup and data profiling
 
-**What I have done**
-
 - Created and activated a Python virtual environment.
 - Installed the project dependencies from `requirements.txt`.
 - Confirmed that the project structure is ready for Phase 1 data profiling.
 
 ## Phase 2: Data cleaning
 
-**What I have done**
-
 - Reviewed the planned data-cleaning tasks and deliverables.
 - Defined standardisation, invalid-record, duplicate, derived-field, and cleaned-data output requirements.
 - Confirmed that cleaned datasets will be stored in `data/cleaned_data/`.
+
+
+## Phase 3: Exploratory and statistical analysis
+- Reviewed the planned exploratory and statistical analysis tasks and deliverables.
+- Created `notebooks/03_data_analysis.ipynb` for the 2025 collision dataset.
+- Exported supporting Phase 3 tables and metrics to `reports/phase3_tables/`.

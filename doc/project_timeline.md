@@ -41,15 +41,16 @@
 
 **Tasks**
 
-- Analyse collision and casualty trends over time.
-- Compare severity and casualty outcomes by condition and location.
-- Examine urban/rural differences.
-- Identify concentrated areas or patterns for further review.
+- Analyse monthly and within-day collision and casualty patterns for 2025.
+- Compare collision severity and casualty outcomes across road, weather, light, and surface categories.
+- Compare collision counts, casualty totals, and fatal-or-serious shares between urban and rural locations.
+- Examine road-layout and geographic patterns, distinguishing descriptive concentrations from risk or disproportionality conclusions.
+- Use summary statistics and categorical comparisons without interpreting associations as causal effects.
 
 **Outputs**
 
 - `03_data_analysis.ipynb`
-- Supporting tables and metrics
+- Supporting aggregate tables, summary metrics, and documented analysis findings
 
 ## Phase 4: Visualisation
 

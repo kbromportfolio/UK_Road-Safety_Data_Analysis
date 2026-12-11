@@ -1,0 +1,11 @@
+{
+  "source_file": "data\\raw_data\\dft-road-casualty-statistics-collision-2025.csv",
+  "total_records": 101525,
+  "valid_collision_dates": 101525,
+  "total_casualties": 127883,
+  "total_vehicles": 183948,
+  "fatal_collisions": 1453,
+  "serious_collisions": 25191,
+  "slight_collisions": 74881,
+  "fatal_or_serious_share": 0.2624378231962571
+}
