@@ -23,13 +23,19 @@
 - Remove or correct invalid records according to documented rules.
 - Resolve duplicate records.
 - Create derived fields needed for analysis.
-- Save cleaned datasets to `data/cleaned/`.
+- Save cleaned datasets to `data/cleaned_data/`.
 
 **Outputs**
 
 - `02_data_cleaning.ipynb`
 - Cleaned data
 - Updated data quality report
+
+**What I have done**
+
+- Documented the data-cleaning workflow and required deliverables.
+- Defined the column, data-type, invalid-record, duplicate, and derived-field checks.
+- Confirmed the cleaned-dataset location as `data/cleaned_data/`.
 
 ## Phase 3: Exploratory and statistical analysis
 
