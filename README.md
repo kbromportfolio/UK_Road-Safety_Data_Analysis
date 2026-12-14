@@ -40,3 +40,15 @@ python -m pip install -r requirements.txt
 - Reviewed the planned exploratory and statistical analysis tasks and deliverables.
 - Created `notebooks/03_data_analysis.ipynb` for the 2025 collision dataset.
 - Exported supporting Phase 3 tables and metrics to `reports/phase3_tables/`.
+
+## Phase 4: Visualisation
+
+- Created `notebooks/04_data_visualisation.ipynb` and its reusable plotting script.
+- Exported temporal, category, severity-share, and LSOA concentration figures to `images/`.
+- The figures are descriptive; they do not adjust for exposure or establish risk or causation.
+
+Run the plotting script from the project root to regenerate the images:
+
+```powershell
+python notebooks\04_data_visualisation.py
+```
