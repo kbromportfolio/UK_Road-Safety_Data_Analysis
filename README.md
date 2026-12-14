@@ -52,3 +52,6 @@ Run the plotting script from the project root to regenerate the images:
 ```powershell
 python notebooks\04_data_visualisation.py
 ```
+
+## Phase 5: Reporting
+

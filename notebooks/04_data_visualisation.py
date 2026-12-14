@@ -117,8 +117,14 @@ def plot_severity_shares():
 
     for axis, (title, filename, label_column) in zip(axes.flat, categories):
         summary = load_summary(filename).sort_values("fatal_or_serious_share")
+        labels = [
+            f"{category}\n(n={count:,})"
+            for category, count in zip(
+                summary[label_column], summary["collisions"]
+            )
+        ]
         bars = axis.barh(
-            summary[label_column],
+            labels,
             summary["fatal_or_serious_share"],
             color="#D97706",
         )
