@@ -55,3 +55,7 @@ python notebooks\04_data_visualisation.py
 
 ## Phase 5: Reporting
 
+- Summarised and cross-checked the 2025 findings against the source and validated aggregate tables.
+- Documented data limitations, descriptive caveats, and prioritised evidence-based recommendations.
+- Report: [findings_and_recommendations.md](reports/findings_and_recommendations.md)
+
