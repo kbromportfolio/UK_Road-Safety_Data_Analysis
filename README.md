@@ -34,6 +34,8 @@ python -m pip install -r requirements.txt
 - Reviewed the planned data-cleaning tasks and deliverables.
 - Defined standardisation, invalid-record, duplicate, derived-field, and cleaned-data output requirements.
 - Confirmed that cleaned datasets will be stored in `data/cleaned_data/`.
+- Saved the cleaned 2025 collision dataset to `data/cleaned_data/dft-road-casualty-statistics-collision-2025-cleaned.csv`.
+- Recreate it with `python notebooks\02_data_cleaning.py`.
 
 
 ## Phase 3: Exploratory and statistical analysis
@@ -58,4 +60,8 @@ python notebooks\04_data_visualisation.py
 - Summarised and cross-checked the 2025 findings against the source and validated aggregate tables.
 - Documented data limitations, descriptive caveats, and prioritised evidence-based recommendations.
 - Report: [findings_and_recommendations.md](reports/findings_and_recommendations.md)
+
+## Milestone status
+
+Phases 1 through 5 are complete: the dataset is cleaned and analysed, visualisations have been exported, and findings and recommendations are documented.
 
